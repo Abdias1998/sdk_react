@@ -25,11 +25,11 @@ const Header: React.FC = () => {
             FeexPay SDK Showcase
           </div>
           <nav className="flex items-center space-x-6">
-            <a href="https://github.com/adinsi-abdias/feexpay-react-sdk" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-blue-700 transition-colors duration-300 flex items-center space-x-2">
+            <a href="https://github.com/Abdias1998/sdk_react" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-blue-700 transition-colors duration-300 flex items-center space-x-2">
               <GithubIcon className="w-6 h-6" />
               <span className="hidden sm:inline">GitHub</span>
             </a>
-            <a href="https://www.npmjs.com/package/@feexpay/react-sdk" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-blue-700 transition-colors duration-300 flex items-center space-x-2">
+            <a href="https://www.npmjs.com/package/@feexpay/react-sdk?activeTab=readme" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-blue-700 transition-colors duration-300 flex items-center space-x-2">
               <NpmIcon className="w-6 h-6" />
               <span className="hidden sm:inline">NPM Package</span>
             </a>

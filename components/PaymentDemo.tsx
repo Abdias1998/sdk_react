@@ -55,6 +55,7 @@ function MyPaymentComponent() {
       </h1>
       <p className="text-slate-600 text-lg mb-8 text-center max-w-2xl mx-auto">
         Integrate the FeexPay SDK into your React application with just a few lines of code. This demo showcases a live, interactive example.
+    
       </p>
 
       <div className="grid md:grid-cols-2 gap-8 items-start">
